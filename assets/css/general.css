@@ -1,0 +1,177 @@
+/*Estilos de los blockui*/
+@media only screen and (max-width: 960px){
+.logo__img {
+    width: 100%;
+    height: auto;
+}
+.pagination li:nth-last-child(2){
+    background: transparent;
+}
+.profile__link{
+padding: 5px 30px;
+    padding-left: 12px;
+    padding-right: 25px;
+}
+.profile__container{
+    margin-bottom: 10px;
+}
+}
+
+
+@media only screen and (max-width: 500px){
+    .main__radios{
+        display: block;
+    }
+.content__radio{
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    display: block;   
+}
+.main__radios .content__radio:not(:first-child){
+    margin-left: 0;
+}
+.element__radio + span{
+    vertical-align: -9px;
+}
+.logo__link{
+    margin: 0;
+
+}
+.logo__img{
+       margin-bottom: 0; 
+}
+
+.BarraVerticalCont > div{
+    width: 100%;
+    padding: 0;
+}
+.pagination li:last-child {
+    display: block;
+    margin-top: 12px;
+}
+.pagination {
+    display: block;
+}
+.pagination li{
+    display: inline-block;
+}
+.divi{
+    display: none;
+}
+.cont-tab{
+    margin-top: 48px;
+}
+nav .sistem__container  li a{
+    font-size: 1.75rem;
+    padding: 6px;
+}
+nav ul li{
+    border-bottom: 1px solid #676767;
+}
+
+}
+
+.table {
+ font-size:14px;
+}
+.msjito {
+    font-size:12px;
+}
+.error > div {
+    color: red;
+    font-size: 10px;
+}
+.negrita {
+    font-weight:bold;
+
+}
+.tooltipt {
+    position: relative;
+    display: inline-block;
+    border-bottom: 1px dotted black;
+}
+
+.tooltipt .tooltiptext {
+    visibility: hidden;
+    width: 280px;
+    background-color: #88201e;
+    color: #FFFFFF;
+    font-family: Arial;
+    text-align: justify;
+    text-justify: inter-word;
+    font-size: 14px;
+    border-radius: 5px;
+    padding: 10px;
+    position: absolute;
+    z-index: 99;
+    bottom: 125%;
+    left: 50%;
+    margin-left: -140px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.tooltipt .tooltiptext::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #88201e transparent transparent transparent;
+}
+
+.tooltipt:hover .tooltiptext {
+    visibility: visible;
+    opacity: 1;
+}
+
+.tooltipt .tooltiptext2 {
+    visibility: hidden;
+    width: 120px;
+    background-color: #88201e;
+    font-family: Arial;
+    text-align: justify;
+    text-justify: inter-word;
+    color: #FFFFFF;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    left: 50%;
+    margin-left: -60px;
+}
+
+.tooltipt:hover .tooltiptext2 {
+    visibility: visible;
+    opacity: 1;
+}
+.textonotiResaltado {
+    background: #bac3de;
+    /*position: absolute;
+    left: 0;
+    bottom: -1.9vh;
+    max-width:64%;*/
+    padding: 1.2rem 1.2rem 25px 1.2rem;
+    font-size: 13px;
+    color: black;
+}
+.boxmensaje_jee {
+    padding: 55px 30px 0;
+    display: inline-block;
+    width: 350px;
+}
+.boxDatos1_jee {
+    top: 320px;
+    right: 450px;
+    display: inline-block;
+    height: 160px;
+}
+.mensaje {
+    padding-left:25px;
+}

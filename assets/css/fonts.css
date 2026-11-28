@@ -1,0 +1,119 @@
+/*
+ * Fuentes
+ * @author mfyance
+ */
+
+/*
+ * Arial Rounded MT
+ */
+@font-face {
+    font-family: 'Arial-Ligth';
+    src: 
+        url('../font/arial/ArialRoundedMTLigth.eot?#iefix') format('embedded-opentype'),
+        url('../font/arial/ArialRoundedMTLigth.woff') format('woff'),
+        url('../font/arial/ArialRoundedMTLigth.woff2') format('woff2'),
+        url('../font/arial/ArialRoundedMTLigth.ttf') format('truetype'),
+        url('../font/arial/ArialRoundedMTLigth.svg#open-sans') format('svg');
+}
+
+@font-face {
+    font-family: 'Arial-Extra-Bold';
+    src: 
+        url('../font/arial/ArialRoundedMTExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('../font/arial/ArialRoundedMTExtraBold.woff') format('woff'),
+        url('../font/arial/ArialRoundedMTExtraBold.woff2') format('woff2'),
+        url('../font/arial/ArialRoundedMTExtraBold.ttf') format('truetype'),
+        url('../font/arial/ArialRoundedMTExtraBold.svg#open-sans') format('svg');
+}
+
+/*
+ * Swiss721 L
+ */
+@font-face {
+    font-family: 'Swiss-Light';
+    src: 
+        url('../font/swiss/Swiss721LightBT.eot?#iefix') format('embedded-opentype'),
+        url('../font/swiss/Swiss721LightBT.woff2') format('woff2'),
+        url('../font/swiss/Swiss721LightBT.woff') format('woff'),
+        url('../font/swiss/Swiss721LightBT.ttf') format('truetype'),
+        url('../font/swiss/Swiss721LightBT.svg#open-sans') format('svg');
+}
+
+/*
+ * Swiss721 BT
+ */
+@font-face {
+    font-family: 'Swiss-Bold';
+    src: 
+        url('../font/swiss/Swiss721BoldBT.eot?#iefix') format('embedded-opentype'),
+        url('../font/swiss/Swiss721BoldBT.woff2') format('woff2'),
+        url('../font/swiss/Swiss721BoldBT.woff') format('woff'),
+        url('../font/swiss/Swiss721BoldBT.ttf') format('truetype'),
+        url('../font/swiss/Swiss721BoldBT.svg#open-sans') format('svg');
+}
+
+/*
+ * Lucida Sans
+ */
+@font-face {
+    font-family: 'Lucida-Italic';
+    src: 
+        url('../font/lucida/LucidaSansItalic.eot?#iefix') format('embedded-opentype'),
+        url('../font/lucida/LucidaSansItalic.woff2') format('woff2'),
+        url('../font/lucida/LucidaSansItalic.woff') format('woff'),
+        url('../font/lucida/LucidaSansItalic.ttf') format('truetype'),
+        url('../font/lucida/LucidaSansItalic.svg#open-sans') format('svg');
+}
+@font-face {
+    font-family: 'Lucida-Semi-Bold-Italic';
+    src: 
+        url('../font/lucida/LucidaSansSemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('../font/lucida/LucidaSansSemiBoldItalic.woff') format('woff'),
+        url('../font/lucida/LucidaSansSemiBoldItalic.ttf') format('truetype'),
+        url('../font/lucida/LucidaSansSemiBoldItalic.svg#open-sans') format('svg');
+}
+
+/*
+ * Material Icons
+ */
+@font-face {
+    font-family: 'Material Icons';
+    src: 
+        url(../font/material/MaterialIcons-Regular.woff2) format('woff2'),
+        url(../font/material/MaterialIcons-Regular.woff) format('woff'),
+        url(../font/material/MaterialIcons-Regular.ttf) format('truetype'),
+        url(../font/material/MaterialIcons-Regular.svg) format('svg');
+}
+
+.material-icons {
+    font-family: 'Material Icons';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    display: inline-block;
+    line-height: 1;
+    text-transform: none;
+    letter-spacing: normal;
+    word-wrap: normal;
+    white-space: nowrap;
+    direction: ltr;
+    /* Support for all WebKit browsers. */
+    -webkit-font-smoothing: antialiased;
+    /* Support for Safari and Chrome. */
+    text-rendering: optimizeLegibility;
+    /* Support for Firefox. */
+    -moz-osx-font-smoothing: grayscale;
+    /* Support for IE. */
+    font-feature-settings: 'liga';
+}
+
+/*
+ * DXIcons
+ */
+@font-face {
+    font-family: 'DXIcons';
+    src:    url(../font/dx/dxicons.woff) format('woff'),
+            url(../font/dx/dxicons.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}

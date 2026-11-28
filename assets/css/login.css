@@ -1,0 +1,424 @@
+html, body, div, span, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+abbr, address, cite, code,
+del, dfn, em, img, ins, kbd, q, samp,
+small, strong, sub, sup, var,
+b, i,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section, summary,
+time, mark, audio, video {
+    margin:0;
+    padding:0;
+    border:0;
+}
+article,aside,details,figcaption,figure,
+footer,header,hgroup,menu,nav,section {
+    display:block;
+}
+a{
+    margin:0;
+    padding:0;
+    text-decoration: underline;
+}
+ul{
+    list-style: none;
+}
+p{
+    color: #1b1b1b;
+margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 16px;
+}
+strong{
+    color: black;
+}
+.clear{
+    clear: both;
+}
+
+
+
+@font-face {
+    font-family: 'latoregular';
+    src: url('../fonts/lato-regular-webfont.woff2') format('woff2'), url('../fonts/lato-regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'OpenSans';
+    src: url('../fonts/opensans-regular-webfont.woff2') format('woff2'), url('../fonts/opensans-regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+/*end reset*/
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: #eceef7 !important;
+}
+app-root {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+}
+.boxlogin{
+    display: flex;
+    min-height: 100vh;
+    background: #eceef7;   
+}
+.boxlogin__presentacion{
+width: 58%;
+ 
+}
+.boxlogin__presentacion__inner {
+    padding: 55px 30px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+        display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.boxlogin__presentacion__textos {
+    color: #fff;
+    display: block;
+    text-align: center;
+        padding: 0 100px;
+}
+.boxlogin__presentacion__textos h1{
+color: black;
+    font-family: 'OpenSans';
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.boxlogin__presentacion__principal {
+    flex: 1;
+    padding: 80px;
+    padding-top: 10px;
+    padding-bottom: 0;
+    max-height: 50vh;
+    box-sizing: border-box;
+}
+.boxlogin__boxform {
+
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    min-width: 360px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/*LOGIN FIN-----------------*/
+
+
+.group            { 
+  position:relative; 
+  margin-bottom:20px; 
+}
+.group input               {
+    font-size: 14px;
+    padding: 8px 20px 8px 30px;
+    display: block;
+    width: 100%;
+    border: none;
+    /* border-radius: 25px; */
+        border-bottom: 1px solid #b7b7b7;
+   
+
+}
+.group input:focus         { outline:none; }
+
+/* LABEL ======================================= */
+.group label                {
+color: #999;
+    font-size: 14px;
+    font-weight: normal;
+    position: absolute;
+    pointer-events: none;
+    left: 30px;
+/*    right: 0;*/
+    text-align: center;
+    width: auto;
+    top: 8px;
+    transition: 0.4s ease all;
+    -moz-transition: 0.4s ease all;
+    -webkit-transition: 0.4s ease all;
+}
+/* active state */
+.group input:focus ~ label, .group input:valid ~ label        {
+  top:-10px;
+  font-size:11px;
+  color:#D10000;
+}
+/* HIGHLIGHTER ================================== */
+.highlight {
+  position:absolute;
+  height:60%; 
+  width:100px; 
+  top:25%; 
+  left:0;
+  pointer-events:none;
+  opacity:0;
+}
+/* active state */
+.group input:focus ~ .highlight {
+  -webkit-animation:inputHighlighter 0.3s ease;
+  -moz-animation:inputHighlighter 0.3s ease;
+  animation:inputHighlighter 0.3s ease;
+}
+/* ANIMATIONS ================ */
+@-webkit-keyframes inputHighlighter {
+    from { background:#fff; }
+  to    { width:0; background:transparent; }
+}
+@-moz-keyframes inputHighlighter {
+    from { background:#fff; }
+  to    { width:0; background:transparent; }
+}
+@keyframes inputHighlighter {
+    from { background:#fff; }
+  to    { width:0; background:transparent; }
+}
+
+
+/*.login-form .group input{
+    padding: 10px 20px 10px 20px;
+}*/
+.login-form .group label{
+        top: 10px;
+}
+.login-form .btn-principal{
+    max-width: 100%;
+}
+
+
+.group .btn-principal, .btn-principal {
+    background: #ec0b0b;
+    text-align: center;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 70px;
+    display: block;
+    margin: 0 auto;
+    border:0;
+
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 14px;
+    -webkit-transition: all 0.2s ease;
+    -moz-transition: all 0.2s ease;
+    -o-transition: all 0.2s ease;
+    transition: all 0.2s ease;
+}
+.login-form h1, .login-form .sub{
+font-size: 28px;
+    letter-spacing: 1px;
+    text-align: center;
+    color: #000;
+    font-family: 'OpenSans';
+    font-weight: bold;
+    line-height: 33px;
+}
+.login-form .sub {
+    font-size: 19px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+.logo{
+max-width: 100px;
+    display: block;
+    margin: 20px auto;
+    margin-top: 0;
+}
+.box_inner_login{
+    background: white;
+    padding: 35px 45px;
+    border-radius: 20px;
+    width: 100%;
+        margin-top: 15px;
+    max-width: 410px;
+    box-shadow: 0 20px 35px rgba(0,0,0,0.2);
+}
+.text-reg{
+    color: black;
+    display: block;
+    font-size: 15px;
+    text-align: center;
+}
+.text-reg a{
+    color: black;
+    font-weight: bold;
+}
+.line{
+background: black;
+    height: 7px;
+    width: 60px;
+    margin: 20px auto;
+    display: block;
+    border-radius: 31px;
+}
+.boxinputtext {
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    margin-top: -3px;
+}
+.iconlogin{
+    position: absolute;
+    top: 50%;
+    left: 0px;
+    margin-top: -8px;
+    max-width: 18px;
+    width: 18px;
+    height: 18px;
+ 
+}
+.iconlogin.user{
+       background: url(../imgs/user.svg) no-repeat center left;
+}
+.iconlogin.pass{
+       background: url(../imgs/pass.svg) no-repeat center left;
+}
+.iconlogin img{
+    width: 100%;
+    display: block;
+}
+.top-opciones{
+    margin-bottom: 0;
+    margin-left: auto;
+}
+.top-opciones li{
+    margin: 0 15px;
+       display: inline-block;
+}
+.top-opciones img{
+    display: block;
+    max-width: 30px;
+    margin: 0 auto;
+}
+.top-opciones span{
+    color: black;
+    text-align: center;
+    font-size: 15px;
+}
+/*INTERNA-------------------*/
+
+.navbar-brand img {
+    display: block;
+    width: 100%;
+        max-width: 70px;
+}
+.nav-item{
+    margin: 0 15px;
+}
+.line-nav.nav-item:after{
+    content: "";
+    display: block;
+    height: 4px;
+    width: 25px;
+    margin: 0 auto;
+    background: black;
+}
+.navbar-light .navbar-nav .active>.nav-link{
+    color: #ec0b0b;
+}
+.line-nav.nav-item.active:after{
+    background: #ec0b0b;
+}
+.navbar-light .navbar-nav .nav-link{
+    color: black;
+    text-decoration: none;
+}
+.namebox{
+    background: url(../imgs/name.svg) no-repeat left center;
+    padding-left: 30px;
+    background-size: 28px;
+}
+.section{
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+}
+.title{
+color: black;
+    font-family: 'OpenSans';
+    font-weight: bold;
+    font-size: 22px;
+    text-align: center;
+}
+.box_inner_login .info-mobile{
+    display: none;
+}
+.box-opc{
+    width: 100%;
+    display: flex;
+    max-width: 380px;
+}
+@media (max-width: 880px) {
+    
+    .boxlogin__presentacion__textos{
+            padding: 0 20px;
+    }
+
+}
+
+@media (max-width: 680px) {
+    
+    .boxlogin__presentacion__textos{
+            padding: 0 20px;
+    }
+.boxlogin__presentacion{
+    display: none;
+}
+.box_inner_login .info-mobile{
+    display: block;
+    padding: 0;
+    width: 90%;
+    margin: 0 auto;
+}
+.logo{
+        max-width: 70px;
+        margin-bottom: 10px;
+}
+.info-mobile img{
+        width: 70%;
+    margin: 12px auto;
+    display: block;
+}
+.box_inner_login{
+        padding: 20px 35px;
+}
+.top-opciones{
+    margin-right: 0;
+}
+.info-mobile h2{
+    font-size: 20px;
+    text-align: center;
+}
+.login-form .sub {
+    font-size: 16px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-weight: normal;
+}
+.top-opciones{
+       margin-top: 8px; 
+}
+.top-opciones span{
+  font-size: 13px;  
+}
+.box_inner_login{
+    width: 92%;
+}
+}
