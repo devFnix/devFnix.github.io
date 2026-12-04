@@ -1,0 +1,1 @@
+import{b as a,c as b}from"./chunk-VH3EYOFV.js";import"./chunk-CDBKOZ23.js";import"./chunk-GAW7C2BU.js";import"./chunk-YGZJES4R.js";import"./chunk-VXV6R2NH.js";import"./chunk-UV2WXM36.js";import"./chunk-DOP7W2VP.js";import"./chunk-I6X5DAAM.js";export{a as ADMIN_PAGES,b as ADMIN_ROUTES};
